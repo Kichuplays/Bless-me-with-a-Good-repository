@@ -1,9 +1,7 @@
 using UnityEngine.SceneManagement;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.Rendering;
-using System.Runtime.CompilerServices;
-using static UnityEngine.Rendering.DebugUI.Table;
+
 
 public class BattleManager : MonoBehaviour
 {
