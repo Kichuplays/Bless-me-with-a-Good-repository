@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dcf49cbb3f985847b7a7b97cb87c59d, type: 3}
+  m_Name: Slime
+  m_EditorClassIdentifier: 
+  enemyName: Slime
+  modelPrefab: {fileID: 0}
+  enemyHealth: 37
+  enemyDmg: 12
+  magic: 15
+  defense: 7
+  fire: 1
+  water: 2
+  earth: 2
+  wind: 0
+  ice: 3
+  skills:
+  - {fileID: 11400000, guid: 6a6d6a0e838407a4ebdfac6594298921, type: 2}

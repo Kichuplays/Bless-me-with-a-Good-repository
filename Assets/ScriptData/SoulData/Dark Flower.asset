@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c22cfcac80812fd49bee0c8688b7837d, type: 3}
+  m_Name: Dark Flower
+  m_EditorClassIdentifier: 
+  SoulName: Dark Flower
+  ModelPrefab: {fileID: 0}
+  attackBonus: 12
+  magicBonus: 11
+  defenseBonus: 13
+  agilityBonus: 9
+  fire: 1
+  ice: 0
+  earth: 2
+  water: 2
+  wind: 0
+  Skills:
+  - {fileID: 11400000, guid: 2b7f8852e09afa5428031b68d365df7b, type: 2}
+  - {fileID: 11400000, guid: 5beb5edbc155bda46acfdd84572c82ca, type: 2}
+  - {fileID: 11400000, guid: 6a6d6a0e838407a4ebdfac6594298921, type: 2}
+  - {fileID: 11400000, guid: 2428e9d7028ba7c46ba4902ba9f9d762, type: 2}

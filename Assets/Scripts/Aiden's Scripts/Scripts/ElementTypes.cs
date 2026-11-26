@@ -6,6 +6,6 @@ public enum ElementType
     water,
     earth,
     ice,
-    pychical
+    physical
 
 }

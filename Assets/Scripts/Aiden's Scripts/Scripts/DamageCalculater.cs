@@ -10,7 +10,7 @@ public static class DamageCalculater
     {
         int attackPower;
 
-        if (skill.element == ElementType.pychical)
+        if (skill.element == ElementType.physical)
         {
             attackPower =
                 summonController.GetAttack(player);
