@@ -4,7 +4,16 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/OverworldTest.unity
+    guid: 21c7116044e27354fb9126fe289bf94d
+  - enabled: 1
+    path: Assets/Scenes/Aiden test battle scene.unity
+    guid: c13e5a9a4b9d2c24093400bcf0deaa3a
+  - enabled: 1
+    path: Assets/Scenes/Main menu.unity
+    guid: 19234402f4dcfb446ba6c7f33c01582f
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: fb8e8d2183f87424aa5a6ec6c3d570a0, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}

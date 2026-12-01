@@ -31,7 +31,7 @@ public class OverworldEnemy : MonoBehaviour
         BattleData.instance.SetEncounter(encounterData);
 
 
-        SceneManager.LoadScene("BattleScene"); 
+        SceneManager.LoadScene("Aiden test battle scene"); 
         }
 
 }
